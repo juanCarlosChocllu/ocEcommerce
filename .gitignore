@@ -1,0 +1,62 @@
+# Node.js
+node_modules/
+
+# Build directory
+build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux
+*~
+
+# dotenv environment variable files
+.env
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# React Native
+.expo/
+
+# Testing
+coverage/
+
+# IDEs
+.idea/
+
+# Production build
+/dist/
+
+# SASS
+.sass-cache/
+
+# Serverless framework
+.serverless/
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Npm package-lock
+package-lock.json
